@@ -1,5 +1,5 @@
 You need to import tree from f_path_tree.
-Example
+For example:
 import f_path_tree
 from f_path_tree import tree
 
